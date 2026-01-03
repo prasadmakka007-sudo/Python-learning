@@ -1,0 +1,6 @@
+plt.figure(figsize=(6,4))
+plt.plot(df["Quantity"], df["Price"], color="red", marker="o")
+plt.xlabel("Quantity")
+plt.ylabel("Price")
+plt.title("Quantity vs price Line chart")
+plt.show()
